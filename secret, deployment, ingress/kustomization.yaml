@@ -3,6 +3,9 @@ secretGenerator:
   literals:
   - password=senhalegaldemais123
 
+generatorOptions:
+  disableNameSuffixHash: true 
+
 resources:
   - mysql-deployment.yaml
   - wordpress-deployment.yaml
